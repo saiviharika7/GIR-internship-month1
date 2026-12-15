@@ -1,5 +1,6 @@
 # Day 5 – Git Fundamentals: Four Stages and Version Control
-
+**Name:** Chitneni Sai Viharika
+**ID:** STU-00058
 **Internship:** DevSecOps  
 **Organization:** GIR Technologies  
 **Topic:** Git, Version Control and Git Workflow
@@ -21,6 +22,8 @@ It is especially useful when multiple developers work on the same project.
 ## 2. Types of Version Control Systems
 
 There are three major types of version control systems.
+<img width="1553" height="1302" alt="image" src="https://github.com/user-attachments/assets/8f520353-ebd1-47bd-81fd-146f0f2d24e8" />
+
 
 ### 2.1 Local Version Control System (LVCS)
 
@@ -59,6 +62,8 @@ A Distributed Version Control System gives every developer a local copy of the c
 Git is a free and open-source Distributed Version Control System used to track changes in source code.
 
 It helps developers manage project versions, maintain code history and collaborate with other team members.
+<img width="1393" height="1131" alt="image" src="https://github.com/user-attachments/assets/42002065-a324-4ae3-98d7-6b1d20366e76" />
+
 
 ### Features of Git
 
@@ -81,6 +86,8 @@ It helps developers manage project versions, maintain code history and collabora
 ## 4. Understanding the Four Stages of Git
 
 The Git workflow can be understood through four main stages.
+<img width="480" height="360" alt="image" src="https://github.com/user-attachments/assets/5716cd71-24af-4d9d-8e49-e0ffc3f44107" />
+
 
 ### Stage 1 – Working Directory
 
@@ -162,6 +169,8 @@ The Remote Repository is an online copy of the project hosted on platforms such 
 **Step 3:** Entered the project directory.
 
 `cd git-demo`
+<img width="1000" height="1022" alt="Screenshot 2026-12-15 194537" src="https://github.com/user-attachments/assets/4e1bbae1-96bf-4e4f-a043-919978ec0dbd" />
+
 
 ### Activity 2 – Initializing Git
 
@@ -172,14 +181,16 @@ The Remote Repository is an online copy of the project hosted on platforms such 
 **Step 5:** Checked the repository status.
 
 `git status`
+<img width="878" height="1012" alt="Screenshot 2026-12-15 194605" src="https://github.com/user-attachments/assets/9e17fb3e-d17f-468f-b646-1aba6efe80ea" />
+
 
 ### Activity 3 – Creating and Adding Files
 
-**Step 6:** Created a sample file named `greetings.txt` inside the project folder.
+**Step 6:** Created a sample file named `dash.html` inside the project folder.
 
 **Step 7:** Added the file to the staging area.
 
-`git add greetings.txt`
+`git add dash.html`
 
 **Step 8:** Checked the status to verify that the file was staged.
 
@@ -189,11 +200,13 @@ The Remote Repository is an online copy of the project hosted on platforms such 
 
 **Step 9:** Saved the staged changes using a commit.
 
-`git commit -m "Added greetings file"`
+`git commit -m "Added dash.html"`
 
 **Step 10:** Checked the commit history.
 
 `git log --oneline`
+<img width="1041" height="1011" alt="Screenshot 2026-12-15 194625" src="https://github.com/user-attachments/assets/5bcd0591-c43d-432e-ab83-d5a917674631" />
+
 
 ### Activity 5 – Connecting to GitHub
 
@@ -206,6 +219,8 @@ The Remote Repository is an online copy of the project hosted on platforms such 
 **Step 13:** Verified the remote connection.
 
 `git remote -v`
+<img width="782" height="618" alt="Screenshot 2026-12-15 194641" src="https://github.com/user-attachments/assets/42994455-f56d-4744-b147-d65a70a90d17" />
+
 
 ### Activity 6 – Pushing Changes
 
@@ -214,6 +229,8 @@ The Remote Repository is an online copy of the project hosted on platforms such 
 `git push -u origin main`
 
 **Step 15:** Opened the GitHub repository and verified that the project files were uploaded successfully.
+<img width="1873" height="887" alt="Screenshot 2026-12-15 194716" src="https://github.com/user-attachments/assets/58d6968c-b855-4e9f-9350-fdf124370d36" />
+
 
 ## 7. What I Learned
 
