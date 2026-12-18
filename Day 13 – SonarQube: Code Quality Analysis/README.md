@@ -179,6 +179,19 @@ SonarQube can be deployed using Docker containers, making its setup and manageme
 
 <img width="1920" height="1080" alt="Screenshot (161)" src="https://github.com/user-attachments/assets/fe56be67-bf9d-4379-9e13-bb91f84873af" />
 
+### Step 11: Open the issues one by and check what is the error and how to correct it
+
+<img width="1920" height="1080" alt="Screenshot (164)" src="https://github.com/user-attachments/assets/872a2d83-0f3d-4333-83ae-d429a8a65810" />
+
+### Step 12: Copy the issue address and open it in nano editor 
+- correct the issue in the nano editor and save.
+- follow the same for all the issues.
+
+<img width="1920" height="1080" alt="Screenshot (166)" src="https://github.com/user-attachments/assets/deabdc48-a0fa-4535-b098-24f9417dc84e" />
+
+<img width="1920" height="1080" alt="Screenshot (165)" src="https://github.com/user-attachments/assets/92503117-23a5-4b60-8dda-75e30d0eba45" />
+
+
 
 ## 9. Conclusion
 
