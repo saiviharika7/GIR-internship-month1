@@ -105,10 +105,10 @@ For example, whenever a developer pushes new code to GitHub, a webhook sends a n
 
 **Step 1:** 
 
--Open the Jenkins Dashboard go to the before built item.
--now to run a application we will write a pipeline.
--click on configure and edit the jenkins pipeline.
--In pipeline syntax we can get the syntax for the pipeline
+-Open the Jenkins Dashboard go to the before built item.  
+-now to run a application we will write a pipeline.  
+-click on configure and edit the jenkins pipeline. 
+-In pipeline syntax we can get the syntax for the pipeline.  
 ```groovy
 pipeline {
     agent any
@@ -145,14 +145,14 @@ pipeline {
 
 **Step 2:** 
 
-Click on save and then click Build Now.
+Click on save and then click Build Now.  
 
 <img width="1902" height="875" alt="image" src="https://github.com/user-attachments/assets/27a13d93-3430-4510-bf2a-579f5304ec26" />
 
 **Step 3:** 
 
--If we click logs we can see the errors.   
--error for test phase👇
+-If we click logs we can see the errors.    
+-error for test phase👇  
 
 <img width="1917" height="893" alt="image" src="https://github.com/user-attachments/assets/5cf4bc8d-b938-44de-b84c-9d782133440a" />
 
@@ -225,7 +225,7 @@ webhook is added
 
 **Step 16:** 
 
--In configure make the changes then click apply then save.  
+-In configure make the changes then click apply then save.   
 -github hook log will be added.
 
 <img width="1870" height="825" alt="image" src="https://github.com/user-attachments/assets/e7f004a4-ebe2-440c-9593-78976d4b7f89" />
@@ -249,10 +249,10 @@ webhook is added
 
 **Step 19:** 
 
--make some changes in the repo code.    
--remove the container.  
+-make some changes in the repo code.       
+-remove the container.     
 -now the commit the change.  
--the build will be automatically triggered with clicking the Build Now and commit will also be shown.  
+-the build will be automatically triggered with clicking the Build Now and commit will also be shown.    
 
 <img width="1917" height="886" alt="image" src="https://github.com/user-attachments/assets/a5fe2716-d6ef-4cfc-81c6-31932d60c006" />
 
