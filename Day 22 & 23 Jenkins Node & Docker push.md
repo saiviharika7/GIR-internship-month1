@@ -49,55 +49,134 @@ The general process includes:
 <img width="1913" height="892" alt="Screenshot 2026-12-27 171844" src="https://github.com/user-attachments/assets/0e34393e-2106-4260-9821-d230192f8271" />
 
 
-**Step 2:** Navigate to Manage Jenkins.
+**Step 2:** 
+<img width="1178" height="312" alt="Screenshot 2026-12-27 173728" src="https://github.com/user-attachments/assets/0ccbc5d0-6b36-4e8d-b2d9-0b61b2e0a8ad" />
 
-**Step 3:** Open the Nodes section.
 
-**Step 4:** Explore the existing Jenkins controller node.
+**Step 3:** 
+<img width="1917" height="906" alt="Screenshot 2026-12-27 174144" src="https://github.com/user-attachments/assets/db0e1000-1297-40a8-b6a4-c4a823d00aa7" />
 
-**Step 5:** Select the option to create a new node.
 
-**Step 6:** Enter the required node name.
+**Step 4:** 
+<img width="1917" height="892" alt="Screenshot 2026-12-27 174235" src="https://github.com/user-attachments/assets/82742481-d52f-42f9-8da4-2f01c8f20a62" />
 
-**Step 7:** Configure the node details and number of executors.
 
-**Step 8:** Configure the remote root directory.
+**Step 5:** 
+<img width="1166" height="817" alt="Screenshot 2026-12-27 174301" src="https://github.com/user-attachments/assets/d86e2aa5-292a-4b6d-8977-de4e353b9a60" />
 
-**Step 9:** Select the required launch method.
 
-**Step 10:** Save the node configuration.
+**Step 6:** 
 
-**Step 11:** Verify the node connection status.
+<img width="1013" height="887" alt="Screenshot 2026-12-27 174821" src="https://github.com/user-attachments/assets/8bfd22e1-7bfc-4428-a867-b4c8e9dd2b7e" />
 
-**Step 12:** Check the node details in the Jenkins Dashboard.
 
-### Part B – Docker Build and Push Using Jenkins
+**Step 7:** 
 
-**Step 13:** Open the required project repository.
+<img width="1885" height="503" alt="Screenshot 2026-12-27 174848" src="https://github.com/user-attachments/assets/96fcd0f9-370f-40e6-9e54-65ef24b5be2a" />
 
-**Step 14:** Configure the Docker-related requirements.
 
-**Step 15:** Create or update the Jenkins Pipeline configuration.
+**Step 8:**
 
-**Step 16:** Configure the Docker build instructions.
+<img width="1917" height="887" alt="Screenshot 2026-12-27 175404" src="https://github.com/user-attachments/assets/210c921a-eb3e-45dc-b2c2-a5a6b7c876f0" />
 
-**Step 17:** Build the Docker image.
 
-**Step 18:** Verify the created Docker image.
+**Step 9:** 
+<img width="1260" height="445" alt="Screenshot 2026-12-27 175641" src="https://github.com/user-attachments/assets/21d1d217-8fa5-4479-8845-a50e73493b5b" />
 
-**Step 19:** Configure Docker Hub credentials in Jenkins.
 
-**Step 20:** Configure the Docker image tag.
+**Step 10:** 
+<img width="1917" height="901" alt="Screenshot 2026-12-27 175928" src="https://github.com/user-attachments/assets/38e1a4c4-1e38-4b88-8d68-d785a4d6b1c9" />
 
-**Step 21:** Add the Docker login step to the pipeline.
 
-**Step 22:** Configure the Docker push command.
+**Step 11:** 
+<img width="1237" height="602" alt="Screenshot 2026-12-27 180908" src="https://github.com/user-attachments/assets/0a9ca1e5-2865-4299-a6c4-1435d7ce80e2" />
 
-**Step 23:** Execute the Jenkins Pipeline.
 
-**Step 24:** Verify the pipeline execution through the build logs.
+**Step 12:**
 
-**Step 25:** Open Docker Hub and verify the pushed image.
+<img width="1916" height="900" alt="Screenshot 2026-12-27 181223" src="https://github.com/user-attachments/assets/8b6a6054-83a2-4221-8a2a-47fad6d330a3" />
+
+
+
+**Step 13:** 
+<img width="1907" height="878" alt="Screenshot 2026-12-27 181903" src="https://github.com/user-attachments/assets/e12bec40-b059-4588-ba1a-d4c3b395ac13" />
+
+
+**Step 14:** 
+<img width="1112" height="480" alt="Screenshot 2026-12-27 181914" src="https://github.com/user-attachments/assets/23d294fb-3e28-47a3-9a8d-2867d81cca52" />
+
+
+**Step 15:** 
+<img width="1906" height="771" alt="Screenshot 2026-12-27 181930" src="https://github.com/user-attachments/assets/65bf5d54-ff38-4f12-a896-d3b2021ff437" />
+
+
+**Step 16:** 
+<img width="1917" height="885" alt="Screenshot 2026-12-27 182254" src="https://github.com/user-attachments/assets/eb15825a-f8eb-494c-88e2-1d56c6c04043" />
+
+
+**Step 17:** 
+
+<img width="1867" height="711" alt="Screenshot 2026-12-27 182323" src="https://github.com/user-attachments/assets/47dc8490-8712-4ae0-86c8-f4c2b7dfa672" />
+
+
+**Step 18:** 
+
+<img width="1853" height="832" alt="Screenshot 2026-12-27 183851" src="https://github.com/user-attachments/assets/3eb9408b-2fae-436d-badf-41e1fc541bce" />
+
+**Step 19:** 
+
+<img width="1907" height="886" alt="Screenshot 2026-12-27 183907" src="https://github.com/user-attachments/assets/9214d692-4ba7-48ff-bf52-7fdf1ac2aca1" />
+
+
+**Step 20:** 
+
+<img width="1917" height="852" alt="Screenshot 2026-12-27 184109" src="https://github.com/user-attachments/assets/ed6c73cd-70de-40e0-a5a8-2c8f02cb3128" />
+
+
+**Step 21:** 
+<img width="1916" height="896" alt="Screenshot 2026-12-27 184526" src="https://github.com/user-attachments/assets/ab0a3572-e5e4-47cc-b5e5-295e9ae07a21" />
+
+
+**Step 22:** 
+<img width="1917" height="728" alt="Screenshot 2026-12-27 184538" src="https://github.com/user-attachments/assets/189ca1c7-87b9-40d1-8daa-b0fbec70b832" />
+
+
+**Step 23:** 
+<img width="1572" height="201" alt="Screenshot 2026-12-27 185157" src="https://github.com/user-attachments/assets/0e8d2728-7925-434a-ad6b-53ef0038c04f" />
+
+
+**Step 24:** 
+<img width="1270" height="298" alt="Screenshot 2026-12-27 185206" src="https://github.com/user-attachments/assets/22d57eb2-3002-477b-a319-b072b7bf12a5" />
+
+
+**Step 25:**
+
+<img width="1125" height="127" alt="Screenshot 2026-12-27 185211" src="https://github.com/user-attachments/assets/2c26b392-e35c-4a3d-8a29-01fa4f9c9df2" />
+
+**Step 26:**
+
+<img width="1907" height="892" alt="Screenshot 2026-12-27 185240" src="https://github.com/user-attachments/assets/ddf38d8b-f787-4cf9-849a-61af4db99002" />
+
+**Step 27:**
+
+<img width="1917" height="825" alt="Screenshot 2026-12-27 185426" src="https://github.com/user-attachments/assets/65f27a9d-3a8f-4bf2-bbc8-af9cbcacb624" />
+
+**Step 28:**
+
+<img width="1776" height="541" alt="Screenshot 2026-12-27 185630" src="https://github.com/user-attachments/assets/d7ef24bf-c1a2-4229-b261-ce1448de7c6e" />
+
+**Step 29:**
+
+<img width="1908" height="536" alt="Screenshot 2026-12-27 185751" src="https://github.com/user-attachments/assets/81b2099b-189c-49eb-9621-6923b6074b82" />
+
+**Step 30:**
+
+<img width="1917" height="901" alt="Screenshot 2026-12-27 190102" src="https://github.com/user-attachments/assets/feba3a34-8ebf-4c6a-b8c7-1545eb683591" />
+
+**Step 31:**
+
+<img width="1320" height="481" alt="day22 23 end" src="https://github.com/user-attachments/assets/c2b1dd80-9787-4763-8df1-2837b833ec03" />
+
 
 ## Conclusion
 
