@@ -97,6 +97,7 @@ sudo systemctl status jenkins
 ### Step 8
 
 -Opens the Jenkins Dashboard.
+
 -Click on new item.
 
 <img width="1917" height="932" alt="Screenshot 2026-12-27 123232" src="https://github.com/user-attachments/assets/1d4d6dfa-97c2-49a5-bc47-7ed75821e2a1" />
@@ -125,6 +126,7 @@ sudo systemctl status jenkins
 ### Step 12
 
 -click on that build and then open console output.
+
 -console output is result of the pipeline.
 
 <img width="1886" height="901" alt="image" src="https://github.com/user-attachments/assets/c772ad4c-d3d3-4467-ac59-c8e8421fef1a" />
@@ -133,6 +135,7 @@ sudo systemctl status jenkins
 ### Step 13
 
 -To get the stage view(boxes) we need to install stage view plugin.
+
 -go the  settings on top right corner click on plugins and in available plugins install stage view.
 
 <img width="1917" height="576" alt="image" src="https://github.com/user-attachments/assets/98ad2ca6-1519-4073-9c68-cff088e6c53a" />
@@ -148,6 +151,7 @@ sudo systemctl status jenkins
 ### Step 15
 
 -open the jenkins job we can see the stage view.
+
 -Jenkins is successfully installed and configured.
 
 <img width="1877" height="882" alt="image" src="https://github.com/user-attachments/assets/c65a2f50-ccc0-4c4b-965c-5b4568d9273f" />
