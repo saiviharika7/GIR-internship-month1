@@ -50,7 +50,7 @@ Nexus Repository Manager is a repository management tool developed by Sonatype. 
 
 #
 
-**Step 4: Extracting the Nexus Package**
+**Step 3: Extracting the Nexus Package**
 - I listed the downloaded files and extracted the Nexus package using the `tar` command.  
 - I used the `ls` command to check the extracted Nexus folder and its version.  
 - I renamed the extracted Nexus directory to `nexus` using the `mv` command.   
@@ -59,7 +59,7 @@ Nexus Repository Manager is a repository management tool developed by Sonatype. 
 
 #
 
-**Step 8: Changing Ownership and Configuring Nexus User**
+**Step 4: Changing Ownership and Configuring Nexus User**
 - I changed the ownership of the Nexus directory to the Nexus user.  
 - I also configured the `runAsUser` setting.  
 - I reloaded the systemd configuration and enabled and started the Nexus service.   
@@ -71,28 +71,28 @@ Nexus Repository Manager is a repository management tool developed by Sonatype. 
 
 ### EC2 Security Group and Application Configuration
 
-**Step 10: Opening EC2 Security Group Settings**
+**Step 5: Opening EC2 Security Group Settings**
 - I opened the EC2 instance settings in AWS and selected the option to edit inbound rules.
   
   <img width="1912" height="761" alt="Screenshot 2026-12-30 185137" src="https://github.com/user-attachments/assets/ca288823-70df-49fe-9e30-0802bed913f0" />
 
 #
 
-**Step 11: Adding Inbound Rules**
+**Step 6: Adding Inbound Rules**
 - I added the required inbound rules for ports `8083` and `8081` to allow access to the applications.
   
   <img width="1915" height="802" alt="Screenshot 2026-12-30 185307" src="https://github.com/user-attachments/assets/c4fb5f60-36be-4c20-a1e0-56a13bca7aa5" />
 
 #
 
-**Step 12: Editing Application Properties**
+**Step 7: Editing Application Properties**
 - I opened the `application.properties` file using the nano editor and changed the application port.
   
 - <img width="1920" height="1080" alt="Screenshot (247)" src="https://github.com/user-attachments/assets/cbb5fb93-0143-441a-aed0-5f1e0b71a300" />
 
 #
 
-**Step 13: Cloning the Workshop Repository**
+**Step 8: Cloning the Workshop Repository**
 - I cloned my workshop application repository and used the `ls` command to check the downloaded project files.   
 - After making the changes, I checked the application status again and verified that it was running.
   
@@ -102,7 +102,7 @@ Nexus Repository Manager is a repository management tool developed by Sonatype. 
 
 ### Accessing Nexus Repository Manager
 
-**Step 15: Opening Nexus in the Browser**
+**Step 9: Opening Nexus in the Browser**
 - I copied the public IP address of my EC2 instance and added port `8081` to it.  
 - I opened the address in the browser and accessed the Nexus Repository Manager page.   
 - I opened the Nexus login page and entered the administrator username to access the repository manager.
@@ -111,14 +111,14 @@ Nexus Repository Manager is a repository management tool developed by Sonatype. 
 
 #
 
-**Step 17: Retrieving the Initial Admin Password**
+**Step 10: Retrieving the Initial Admin Password**
 - I went back to Git Bash and executed the command `cat /opt/sonatype-work/nexus3/admin.password` to view the initial administrator password.
   
   <img width="890" height="66" alt="Screenshot 2026-12-30 190833" src="https://github.com/user-attachments/assets/a71e42ba-8ab3-4913-8ab2-129385dca641" />
 
 #
 
-**Step 18: Logging in to Nexus**
+**Step 11: Logging in to Nexus**
 - I entered the retrieved password in the Nexus login page and completed the initial login process.   
 - I opened the Nexus Repository Manager dashboard in the browser and checked that it was accessible.
   
@@ -128,14 +128,14 @@ Nexus Repository Manager is a repository management tool developed by Sonatype. 
 
 ### Creating a Repository and Deploying Artifacts
 
-**Step 20: Configuring the Repository**
+**Step 12: Configuring the Repository**
 - I opened the nano editor again and added the required repository configuration in the project.
   
   <img width="1917" height="901" alt="Screenshot 2026-12-30 192030" src="https://github.com/user-attachments/assets/1acd0ac0-8a6d-473a-965f-b64047010790" />
 
 #
 
-**Step 21: Deploying the Project Using Maven**
+**Step 13: Deploying the Project Using Maven**
 - I executed `mvn clean deploy -DskipITs` to clean the project and deploy its build artifacts.  
 - The Maven build completed successfully.  
   <img width="1900" height="737" alt="Screenshot 2026-12-30 194639" src="https://github.com/user-attachments/assets/b336d2d6-e54a-4267-9b44-8308983174e4" />
@@ -143,7 +143,7 @@ Nexus Repository Manager is a repository management tool developed by Sonatype. 
 
 #
 
-**Step 22: Verifying Artifacts in Nexus**
+**Step 14: Verifying Artifacts in Nexus**
 - I opened the Nexus Repository Browser and selected Maven Releases.   
 - I verified that the deployed release artifacts were available in the repository.  
   <img width="1913" height="926" alt="day-26-end" src="https://github.com/user-attachments/assets/7e310cd8-4d4e-4620-ab31-6d7e5cb98313" />
